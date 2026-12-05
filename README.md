@@ -1,12 +1,12 @@
 ## Ihor Sovertkov
 
-**AI Automation Specialist** in Kyiv, Ukraine, working remotely.
+AI Automation Specialist in Kyiv, Ukraine, working remotely.
 
 I automate work processes with AI. I set the task, design the solution and check the result, while Claude Code and Cursor write the code under my direction. Before this I spent more than 2.5 years as a KYC specialist in iGaming, checking documents within a 5-minute SLA, so every figure in my portfolio comes with its source.
 
-**Open to** full-time, part-time or freelance work, remote: AI implementation, process automation, internal tools, bots and integrations.
+I'm open to remote work, full-time, part-time or freelance, in AI implementation, process automation, internal tools, bots and integrations.
 
-**Portfolio:** [teroter.github.io](https://teroter.github.io/), in English and Ukrainian (українською), with case studies, architecture diagrams and evidence.
+My portfolio, with case studies, architecture diagrams and evidence, is at [teroter.github.io](https://teroter.github.io/) in English and Ukrainian (українською).
 
 ### What I have built
 
@@ -31,11 +31,11 @@ The code of these projects is private.
 
 ### Tools
 
-- **AI:** Claude Code, Cursor, Claude API, MCP servers, Claude Code hooks
-- **Code:** Python (FastAPI), TypeScript, Node.js (Fastify), React, Vue
-- **Platforms:** Cloudflare Workers (D1, KV, Durable Objects), Google Apps Script, Telegram Bot API, Playwright
-- **Data and ops:** MySQL, Redis, SQLite, Docker, PM2, nginx, GitHub Actions, pytest, Vitest
-- **Domain:** KYC, AML, CDD, GDPR, document authenticity checks
+- AI: Claude Code, Cursor, Claude API, MCP servers, Claude Code hooks
+- Code: Python (FastAPI), TypeScript, Node.js (Fastify), React, Vue
+- Platforms: Cloudflare Workers (D1, KV, Durable Objects), Google Apps Script, Telegram Bot API, Playwright
+- Data and ops: MySQL, Redis, SQLite, Docker, PM2, nginx, GitHub Actions, pytest, Vitest
+- Domain: KYC, AML, CDD, GDPR, document authenticity checks
 
 ### Contact
 
