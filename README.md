@@ -40,4 +40,5 @@ The code of these projects is private. I can show it and give a demo at an inter
 ### Contact
 
 - Email: [j.isovertkov@gmail.com](mailto:j.isovertkov@gmail.com)
+- LinkedIn: [linkedin.com/in/ihor-sovertkov](https://www.linkedin.com/in/ihor-sovertkov/)
 - Machine-readable CV: [resume.json](https://teroter.github.io/resume.json), [llms.txt](https://teroter.github.io/llms.txt)
