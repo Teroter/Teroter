@@ -18,7 +18,7 @@ I automate work processes with AI. I set the task, design the solution and check
 | Offline accounting for a military unit | Runs on a laptop without internet, keeps the data in an encrypted database | Python, FastAPI, Vue, SQLite |
 | AI content pipeline | An original character brand from content plan to publication, with a custom LoRA | ComfyUI, Flux, SDXL, WAN |
 
-The code of these projects is private. I can show it and give a demo at an interview.
+The code of these projects is private.
 
 ### How I work with AI
 
